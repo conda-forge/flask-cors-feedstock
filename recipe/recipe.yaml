@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "6.0.5"
+  version: "6.1.0"
   python_check_max: "3.14"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/f/flask-cors/flask_cors-${{ version }}.tar.gz
-  sha256: 30c5031552cd59f620ac0c8211dac45b345d3b2df310e7721879e4f46ef9c601
+  sha256: ee82b4c1578274ab82f63c26dbf0235165514128f8a61bd4da79ecf79c618e06
 
 build:
   number: 0
